@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 import aoc
 from collections import Counter
+import math
 
 DAY = '01'
 TEST = False
@@ -14,11 +15,11 @@ with open(input_filename) as f:
 list_in_order = Counter(lines).most_common()
 
 # part 1
-part1_answer = int(list_in_order[0][0]) * int(list_in_order[1][0]) * int(list_in_order[2][0])
+part1_answer = math.prod([int(x[0]) for x in list_in_order[:3]])
 print("Part 1 answer:", part1_answer)
 
 # part 2
-part2_answer = int(list_in_order[-1][0]) * int(list_in_order[-2][0]) * int(list_in_order[-3][0])
+part2_answer = math.prod([int(x[0]) for x in list_in_order[-3:]])
 print("Part 2 answer:", part2_answer)
 
 aoc.display_stopwatch()
