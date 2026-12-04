@@ -15,8 +15,7 @@ def smallest_window(barcode):
     for window_size in range(1, len(barcode)):
         for slice_start in range(window_size):
             slice_set = set(barcode[slice_start::window_size])
-            if '?' in slice_set:
-                slice_set.remove('?')
+            slice_set.discard('?')
             if len(slice_set) >= 2:
                 break
         else:
