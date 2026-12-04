@@ -21,8 +21,7 @@ def smallest_window(barcode):
                 break
         else:
             return window_size
-    else:
-        return len(barcode)
+    return len(barcode)
 
 
 # part 1
