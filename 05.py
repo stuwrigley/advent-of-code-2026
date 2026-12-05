@@ -36,20 +36,6 @@ def process_button(num, button):
     return num
 
 
-def process_button_sequence(button_sequence):
-    num = 0
-    for button in button_sequence:
-        num = process_button(num, button)
-    return num
-
-
-def process_button_sequence_pt2(button_sequence):
-    num = 0
-    for button in button_sequence:
-        num = process_button_pt2(num, button)
-    return num
-
-
 def process_button_pt2(num, button):
     new_num = process_button(num, button)
     if new_num > 9999:
